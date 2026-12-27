@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rifat Hosen Zip</title>
   <meta name="description" content="Useful Tools, Knowledge, Technology, AI, Education and Resources." />
-  <link rel="canonical" href="https://rifathosenzip.com/" />
+  <link rel="canonical" href="https://rifathosenzip.pages.dev/" />
   <meta name="theme-color" content="#0b0d12" />
 
-  <!-- Open Graph (Social Share Preview) -->
+  <!-- Open Graph -->
   <meta property="og:title" content="Rifat Hosen Zip" />
   <meta property="og:description" content="Useful Tools, Knowledge, Technology, AI, Education and Resources." />
-  <meta property="og:url" content="https://rifathosenzip.com/" />
+  <meta property="og:url" content="https://rifathosenzip.pages.dev/" />
   <meta property="og:type" content="website" />
 
   <!-- Google Fonts -->
@@ -30,7 +30,21 @@
       --accent: #3b82f6;
       --accent-soft: rgba(59, 130, 246, 0.14);
       --accent-hover: #60a5fa;
+      --overlay: rgba(0, 0, 0, 0.6);
       --radius: 14px;
+    }
+
+    body.light {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-hover: #eef2f9;
+      --border: #d9e1ee;
+      --text: #111827;
+      --muted: #526077;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --accent-hover: #1d4ed8;
+      --overlay: rgba(15, 23, 42, 0.45);
     }
 
     * {
@@ -51,6 +65,7 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
+      transition: background-color 0.25s, color 0.25s;
     }
 
     a {
@@ -65,12 +80,12 @@
       padding: 0 20px;
     }
 
-    /* ---------- Navbar ---------- */
+    /* ---------- Top Navbar ---------- */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(11, 13, 18, 0.85);
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -80,59 +95,196 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.15rem;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .icon-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
     }
 
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       font-weight: 800;
       letter-spacing: -0.02em;
     }
 
-    .brand .zip {
+    .brand span {
       color: var(--accent);
       font-weight: 600;
     }
 
-    .nav-links {
+    .nav-center {
       display: flex;
       align-items: center;
       gap: 6px;
       list-style: none;
     }
 
-    .nav-links a {
-      padding: 8px 13px;
+    .nav-center a {
+      padding: 8px 14px;
       border-radius: 8px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 500;
       color: var(--muted);
       transition: background 0.2s, color 0.2s;
     }
 
-    .nav-links a:hover,
-    .nav-links a.active {
+    .nav-center a:hover,
+    .nav-center a.active {
       color: var(--text);
       background: var(--surface);
     }
 
-    .menu-btn {
-      display: none;
+    /* ---------- Side Drawers ---------- */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: var(--overlay);
+      z-index: 190;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+    }
+
+    .backdrop.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 280px;
+      max-width: 82vw;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border-color: var(--border);
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      transition: transform 0.28s ease;
+    }
+
+    .drawer-left {
+      left: 0;
+      border-right: 1px solid var(--border);
+      transform: translateX(-100%);
+    }
+
+    .drawer-right {
+      right: 0;
+      border-left: 1px solid var(--border);
+      transform: translateX(100%);
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-head h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .drawer-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 8px 0 8px 8px;
+    }
+
+    .drawer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .drawer-list a,
+    .drawer-action {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.93rem;
+      font-weight: 500;
       color: var(--text);
-      padding: 8px 12px;
-      border-radius: 8px;
-      font-size: 1.1rem;
+      background: transparent;
+      border: none;
       cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .drawer-list a:hover,
+    .drawer-action:hover {
+      background: var(--surface-hover);
+      color: var(--accent-hover);
+    }
+
+    .drawer-item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .drawer-foot {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .theme-pill {
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-weight: 600;
     }
 
     /* ---------- Hero Section ---------- */
     .hero {
-      padding: 88px 0 64px;
+      padding: 84px 0 56px;
       text-align: center;
     }
 
@@ -145,15 +297,15 @@
       color: var(--accent-hover);
       font-size: 0.8rem;
       font-weight: 600;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .hero h1 {
-      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-size: clamp(2.1rem, 5vw, 3.5rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.15;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero h1 span {
@@ -161,10 +313,10 @@
     }
 
     .hero p {
-      max-width: 620px;
-      margin: 0 auto 32px;
+      max-width: 600px;
+      margin: 0 auto 30px;
       color: var(--muted);
-      font-size: 1.06rem;
+      font-size: 1.04rem;
     }
 
     .hero-actions {
@@ -178,10 +330,13 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 12px 22px;
+      padding: 12px 24px;
       border-radius: 10px;
       font-size: 0.94rem;
       font-weight: 600;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
       transition: transform 0.15s, background 0.2s, border-color 0.2s;
     }
 
@@ -206,12 +361,12 @@
 
     .btn-secondary:hover {
       background: var(--surface-hover);
-      border-color: #323c54;
+      border-color: var(--accent);
     }
 
     /* ---------- Categories Grid ---------- */
     .section {
-      padding: 28px 0 80px;
+      padding: 20px 0 80px;
     }
 
     .section-head {
@@ -219,12 +374,12 @@
       align-items: flex-end;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 26px;
+      gap: 10px;
+      margin-bottom: 24px;
     }
 
     .section-head h2 {
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       font-weight: 700;
       letter-spacing: -0.02em;
     }
@@ -268,7 +423,7 @@
     }
 
     .card h3 {
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       font-weight: 700;
     }
 
@@ -282,16 +437,13 @@
       font-size: 0.88rem;
       font-weight: 600;
       color: var(--accent-hover);
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
     }
 
     /* ---------- Footer ---------- */
     footer {
       margin-top: auto;
       border-top: 1px solid var(--border);
-      padding: 28px 0;
+      padding: 26px 0;
       color: var(--muted);
       font-size: 0.88rem;
     }
@@ -313,62 +465,95 @@
       color: var(--text);
     }
 
-    /* ---------- Mobile Responsive ---------- */
-    @media (max-width: 780px) {
-      .menu-btn {
-        display: block;
+    /* ---------- Mobile ---------- */
+    @media (max-width: 640px) {
+      .nav-center {
+        gap: 2px;
       }
 
-      .nav-links {
+      .nav-center a {
+        padding: 6px 9px;
+        font-size: 0.84rem;
+      }
+
+      .brand {
         display: none;
-        position: absolute;
-        top: 68px;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        align-items: stretch;
-        background: var(--bg);
-        border-bottom: 1px solid var(--border);
-        padding: 12px 20px 18px;
-        gap: 4px;
-      }
-
-      .nav-links.open {
-        display: flex;
-      }
-
-      .nav-links a {
-        padding: 10px 12px;
       }
 
       .hero {
-        padding: 64px 0 48px;
+        padding: 58px 0 42px;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header & Navigation Bar -->
+  <!-- Backdrop Overlay -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Left Drawer (Tools & Hub Categories) -->
+  <aside class="drawer drawer-left" id="leftDrawer" aria-label="Tools and categories menu">
+    <div class="drawer-head">
+      <h3>RIFAT<span style="color:var(--accent)">.ZIP</span></h3>
+      <button class="icon-btn" id="closeLeft" aria-label="Close left menu">&#10005;</button>
+    </div>
+
+    <div class="drawer-label">Tools &amp; Hub</div>
+    <ul class="drawer-list">
+      <li><a href="tools.html"><span class="drawer-item-left">&#128295; Useful Tools</span><span>&rarr;</span></a></li>
+      <li><a href="knowledge.html"><span class="drawer-item-left">&#128218; Knowledge</span><span>&rarr;</span></a></li>
+      <li><a href="technology.html"><span class="drawer-item-left">&#128187; Technology</span><span>&rarr;</span></a></li>
+      <li><a href="ai.html"><span class="drawer-item-left">&#10024; AI Hub</span><span>&rarr;</span></a></li>
+      <li><a href="education.html"><span class="drawer-item-left">&#127891; Education</span><span>&rarr;</span></a></li>
+      <li><a href="resources.html"><span class="drawer-item-left">&#128193; Resources</span><span>&rarr;</span></a></li>
+    </ul>
+
+    <div class="drawer-foot">
+      Quick access to all tools &amp; guides.
+    </div>
+  </aside>
+
+  <!-- Right Drawer (Settings, Helpline, Privacy) -->
+  <aside class="drawer drawer-right" id="rightDrawer" aria-label="Settings and support menu">
+    <div class="drawer-head">
+      <h3>Menu &amp; Settings</h3>
+      <button class="icon-btn" id="closeRight" aria-label="Close right menu">&#10005;</button>
+    </div>
+
+    <div class="drawer-label">Preferences</div>
+    <button class="drawer-action" id="themeToggle">
+      <span class="drawer-item-left">&#9728;&#65039; Appearance</span>
+      <span class="theme-pill" id="themeLabel">Dark</span>
+    </button>
+
+    <div class="drawer-label" style="margin-top:16px;">Support &amp; Legal</div>
+    <ul class="drawer-list">
+      <li><a href="contact.html"><span class="drawer-item-left">&#128222; Helpline / Contact</span><span>&rarr;</span></a></li>
+      <li><a href="privacy.html"><span class="drawer-item-left">&#128274; Privacy &amp; Policy</span><span>&rarr;</span></a></li>
+      <li><a href="terms.html"><span class="drawer-item-left">&#128196; Terms of Use</span><span>&rarr;</span></a></li>
+      <li><a href="about.html"><span class="drawer-item-left">&#8505;&#65039; About RifatZip</span><span>&rarr;</span></a></li>
+    </ul>
+
+    <div class="drawer-foot">
+      &copy; <span id="yearDrawer"></span> Rifat Hosen Zip
+    </div>
+  </aside>
+
+  <!-- Top Navigation Bar -->
   <header>
     <div class="container nav-wrap">
-      <a href="index.html" class="brand">
-        RIFAT<span class="zip">.ZIP</span>
-      </a>
+      <div class="nav-left">
+        <button class="icon-btn" id="openLeft" aria-label="Open tools menu">&#9776;</button>
+        <a href="index.html" class="brand">RIFAT<span>.ZIP</span></a>
+      </div>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
-        &#9776;
-      </button>
-
-      <ul class="nav-links" id="navLinks">
+      <ul class="nav-center">
         <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="tools.html">Tools</a></li>
-        <li><a href="knowledge.html">Knowledge</a></li>
-        <li><a href="technology.html">Technology</a></li>
-        <li><a href="ai.html">AI</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="resources.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
+
+      <button class="icon-btn" id="openRight" aria-label="Open settings and policy menu">&#9881;</button>
     </div>
   </header>
 
@@ -377,15 +562,15 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="container">
-        <span class="badge">rifathosenzip.com</span>
-        <h1>Everything Useful in <span>One Place</span></h1>
+        <span class="badge">rifathosenzip.pages.dev</span>
+        <h1>Explore <span>Rifat Hosen Zip</span></h1>
         <p>
-          Welcome to <strong>Rifat Hosen Zip</strong> — a curated hub for useful tools,
-          practical knowledge, technology, AI, education, and everyday resources.
+          Your all-in-one hub for useful tools, practical knowledge, technology, AI,
+          education, and everyday resources.
         </p>
         <div class="hero-actions">
           <a href="#explore" class="btn btn-primary">Explore Categories</a>
-          <a href="tools.html" class="btn btn-secondary">Open Tools</a>
+          <button class="btn btn-secondary" id="heroOpenTools">Open Tools Drawer</button>
         </div>
       </div>
     </section>
@@ -395,7 +580,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Browse Hub</h2>
-          <p>Select a section to jump straight into its page.</p>
+          <p>Select a category to open its dedicated page.</p>
         </div>
 
         <div class="grid">
@@ -458,27 +643,59 @@
   </footer>
 
   <script>
-    // Mobile Menu Toggle
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
+    const leftDrawer = document.getElementById('leftDrawer');
+    const rightDrawer = document.getElementById('rightDrawer');
+    const backdrop = document.getElementById('backdrop');
 
-    menuBtn.addEventListener('click', () => {
-      const isOpen = navLinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', isOpen);
-      menuBtn.innerHTML = isOpen ? '&#10005;' : '&#9776;';
+    function closeAll() {
+      leftDrawer.classList.remove('open');
+      rightDrawer.classList.remove('open');
+      backdrop.classList.remove('show');
+    }
+
+    function openLeft() {
+      closeAll();
+      leftDrawer.classList.add('open');
+      backdrop.classList.add('show');
+    }
+
+    function openRight() {
+      closeAll();
+      rightDrawer.classList.add('open');
+      backdrop.classList.add('show');
+    }
+
+    document.getElementById('openLeft').addEventListener('click', openLeft);
+    document.getElementById('heroOpenTools').addEventListener('click', openLeft);
+    document.getElementById('openRight').addEventListener('click', openRight);
+    document.getElementById('closeLeft').addEventListener('click', closeAll);
+    document.getElementById('closeRight').addEventListener('click', closeAll);
+    backdrop.addEventListener('click', closeAll);
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAll();
     });
 
-    // Close mobile menu when a link is clicked
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.innerHTML = '&#9776;';
-      });
+    // Dark / Light Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const themeLabel = document.getElementById('themeLabel');
+
+    if (localStorage.getItem('rifatzip-theme') === 'light') {
+      document.body.classList.add('light');
+      themeLabel.textContent = 'Light';
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      themeLabel.textContent = isLight ? 'Light' : 'Dark';
+      localStorage.setItem('rifatzip-theme', isLight ? 'light' : 'dark');
     });
 
-    // Auto-update footer year
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // Auto-update year
+    const yr = new Date().getFullYear();
+    document.getElementById('year').textContent = yr;
+    document.getElementById('yearDrawer').textContent = yr;
   </script>
 </body>
 </html>
