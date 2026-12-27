@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- WEBSITE NAME: change it here (title and meta) and in SITE.name in the script -->
+<title>Rifat Hosen Zip | Updates, resources and guides</title>
+<meta name="description" content="Technology updates, useful resources, educational content, AI tools, apps and articles by Rifat Hosen Zip.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rifat Hosen Zip">
+<meta property="og:description" content="Updates, resources, apps, AI tools and articles.">
+<!-- Add your final URL, then uncomment:
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO/">
+-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232457f5'/%3E%3Cpath d='M7 23V9h5a4 4 0 010 8H7m5 0l4 6m3-14v14m7-14v14m-7-7h7' fill='none' stroke='white' stroke-width='2.2'/%3E%3C/svg%3E">
+<style>
+/* THEME COLORS: edit these variables */
+:root{--accent:#2457f5;--purple:#7c4dff;--bg:#f5f7fb;--card:#fff;--ink:#0b1739;--muted:#52607d;--line:#dfe4f0;--link:var(--accent);--pad:22px;--gap:18px;--sec:64px;color-scheme:light}
+:root[data-theme=dark]{--bg:#070d20;--card:#0f1832;--ink:#eef2ff;--muted:#a9b5d3;--line:#233057;--link:color-mix(in srgb,var(--accent) 50%,#fff);color-scheme:dark}
+:root[data-density=compact]{--pad:14px;--gap:10px;--sec:36px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;margin:0 0 10px}
+h1{font-size:clamp(2.5rem,9vw,4.5rem)}h2{font-size:clamp(1.6rem,4vw,2.1rem)}h3{font-size:1.12rem}
+p{margin:0 0 12px;color:var(--muted)}
+svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1120px,100% - 32px);margin:auto}
+section{padding-block:var(--sec) 0}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;gap:2px;min-height:64px;width:min(1120px,100% - 16px);margin:auto}
+.brand{display:flex;align-items:center;gap:8px;font-weight:750;white-space:nowrap;font-size:.92rem}
+.brand svg{width:32px;height:32px}
+.links{display:none;margin-inline:auto}
+.links a{padding:10px 13px;border-radius:8px;color:var(--muted)}
+[aria-current=true]{color:var(--link)!important;background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.icon{width:38px;height:44px;display:grid;place-items:center;border:0;background:none;border-radius:10px;padding:0;flex:none}
+.tools{display:flex;margin-left:auto}
+.hero{display:grid;gap:24px;align-items:center}
+.badge{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:99px;font-size:.82rem;font-weight:650;color:var(--link);background:var(--card)}
+.hero h1{margin-top:18px}
+.hero p{font-size:1.1rem;max-width:34em}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:650}
+.btn:hover{border-color:var(--accent)}
+.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.art{width:100%;max-width:400px;height:auto;margin:auto;display:none;stroke:none}
+.grid{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));margin-top:20px}
+.cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:var(--pad);box-shadow:0 2px 10px #0b17390a}
+.card p{font-size:.92rem}
+button.card{transition:transform .15s,border-color .15s}
+button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-color:var(--c)}
+.tile{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);margin-bottom:14px}
+.go{margin-top:auto;color:var(--link);font-weight:650;font-size:.9rem}
+.tag{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:6px;background:color-mix(in srgb,var(--c) 14%,transparent);border-left:3px solid var(--c)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;font-size:.8rem;color:var(--muted);margin-bottom:10px;align-items:center}
+.card .btn{margin-top:auto}
+.list{display:grid;gap:var(--gap);margin:18px 0}
+.item{display:grid;gap:8px}
+.item p,.item h3,.item .meta{margin:0}
+.chip{min-height:40px;padding:4px 13px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:.88rem}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+footer .brand svg{width:64px;height:64px}
+.about{display:grid;gap:var(--gap);align-items:start}
+.label{color:var(--link);font-weight:700;font-size:.9rem;margin:0 0 12px}
+.who{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.who h2{margin:0;font-size:clamp(2rem,6vw,3rem)}
+.avatar{width:84px;height:84px;border-radius:22px;object-fit:cover;border:1px solid var(--line)}
+.about h3{margin-top:24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 18px}
+.tags li{padding:4px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:.85rem}
+.folio{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--accent),var(--purple)) border-box}
+.folio .tile{color:var(--link);background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.folio h3{margin:0 0 6px;font-size:1.4rem}
+.folio strong{margin-bottom:8px}
+.folio .btn{align-self:stretch;margin-top:8px}
+[hidden]{display:none!important}
+.social{display:flex;flex-wrap:wrap;gap:8px}
+.social a,.social span{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:10px}
+.social span{opacity:.4}
+footer{margin-top:var(--sec);border-top:1px solid var(--line);background:var(--card);padding:36px 0 calc(24px + env(safe-area-inset-bottom))}
+footer .row{margin-block:16px}
+footer .row a{padding:8px 4px}
+dialog{padding:0;border:0;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#030716a8}
+.drawer{width:min(320px,88vw);height:100dvh;max-height:100dvh;margin:0 auto 0 0;max-width:none}
+.right{margin:0 0 0 auto}
+.drawer[open]{animation:l .2s ease-out}.right[open]{animation-name:r}
+@keyframes l{from{transform:translateX(-100%)}}@keyframes r{from{transform:translateX(100%)}}
+.pop{width:min(620px,100% - 24px);max-height:85dvh;border-radius:18px}
+.inner{padding:20px;min-height:100%}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.nav a{display:flex;gap:12px;align-items:center;padding:11px;border-radius:10px}
+fieldset{border:1px solid var(--line);border-radius:12px;margin:0 0 16px;padding:8px 12px}
+label{display:flex;gap:10px;align-items:center;min-height:40px}
+input[type=radio]{accent-color:var(--accent);width:18px;height:18px}
+.dot{width:18px;height:18px;border-radius:50%}
+#q{width:100%;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.res{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:10px;background:none;padding:10px 12px;margin-top:8px}
+.res small{display:block;color:var(--muted)}
+.body{white-space:pre-line}
+@media(max-width:339px){.cats{grid-template-columns:1fr}.brand span{font-size:.78rem}}
+@media(min-width:700px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.item{grid-template-columns:1fr auto;align-items:center}.item>div{grid-column:1}.item>.btn{grid-column:2;grid-row:1}}
+@media(min-width:900px){.about{grid-template-columns:1.5fr 1fr;gap:48px}.hero{grid-template-columns:1.2fr .8fr}.art{display:block}.links{display:flex}#menuBtn{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<!-- LOGO: edit this symbol (and the favicon above) -->
+<svg hidden><symbol id="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" style="fill:var(--accent);stroke:none"/><path d="M7 23V9h5a4 4 0 010 8H7m5 0 4 6m3-14v14m7-14v14m-7-7h7" style="stroke:#fff;stroke-width:2.2;fill:none"/></symbol></svg>
+
+<header><div class="bar">
+<button class="icon" id="menuBtn" data-open="menu" aria-label="Open menu" data-icon="menu"></button>
+<a class="brand" href="#home" data-go="home"><svg aria-hidden="true"><use href="#logo"/></svg><span data-name></span></a>
+<nav class="links" aria-label="Main"><a href="#home" data-go="home">Home</a><a href="#feed" data-go="updates">Updates</a><a href="#feed" data-go="resources">Resources</a><a href="#feed" data-go="articles">Articles</a><a href="#about" data-go="about">About</a></nav>
+<div class="tools">
+<button class="icon" data-open="search" aria-label="Search" data-icon="search"></button>
+<button class="icon" id="themeBtn" aria-label="Toggle light or dark mode" data-icon="moon"></button>
+<button class="icon" data-open="settings" aria-label="Settings" data-icon="gear"></button>
+</div></div></header>
+
+<main>
+<section class="wrap hero" id="home">
+<div><span class="badge">Welcome to my digital hub</span>
+<h1 data-name></h1>
+<p>Your destination for technology updates, useful resources, educational content, AI tools, apps, and articles.</p>
+<div class="row"><a class="btn primary" href="#resources" data-scroll>Explore Resources</a><a class="btn" href="#feed" data-go="updates">Latest Updates</a></div></div>
+<svg class="art" viewBox="0 0 400 320" aria-hidden="true">
+<g transform="rotate(-8 200 160)"><rect x="80" y="40" width="240" height="70" rx="16" style="fill:var(--purple);opacity:.25"/><rect x="60" y="125" width="280" height="70" rx="16" style="fill:var(--accent);opacity:.5"/><rect x="40" y="210" width="320" height="70" rx="16" style="fill:var(--accent)"/></g>
+<path d="M200 25v270" style="stroke:var(--ink);stroke-width:8;stroke-dasharray:4 10;fill:none"/><rect x="187" y="10" width="26" height="42" rx="9" style="fill:var(--ink)"/></svg>
+</section>
+
+<section class="wrap" aria-labelledby="h-cat"><h2 id="h-cat">Explore categories</h2><div class="grid cats" id="cats"></div></section>
+<section class="wrap" id="resources"><h2>Featured resources</h2><p>Sample entries for demonstration. Replace them with your own.</p><div class="grid" id="featured"></div></section>
+<section class="wrap" id="feed"><h2 id="feedTitle">Latest updates</h2><div class="row" id="chips" role="group" aria-label="Filter by category"></div><div class="list" id="list" aria-live="polite"></div><button class="btn" id="all"></button></section>
+<section class="wrap about" id="about" aria-labelledby="pName">
+<div>
+<p class="label">About Me</p>
+<div class="who"><svg class="avatar" id="monogram" style="border:0" aria-hidden="true"><use href="#logo"/></svg><img class="avatar" id="photo" alt="" width="84" height="84" loading="lazy" hidden><h2 id="pName"></h2></div>
+<p id="pIntro"></p>
+<h3>About This Website</h3>
+<p id="pSite"></p>
+<h3>Interests</h3>
+<ul class="tags"><li>Technology</li><li>AI</li><li>Education</li><li>Digital Resources</li><li>Content Creation</li></ul>
+<div class="social" id="aboutSocial"></div>
+</div>
+<div class="card folio">
+<span class="tile" data-icon="folder"></span>
+<h3>My Portfolio</h3>
+<strong id="pCardName"></strong>
+<p>Explore my personal portfolio, projects and creative work.</p>
+<a class="btn primary" id="portfolio" hidden>View My Portfolio</a>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<a class="brand" href="#home" data-go="home"><svg aria-hidden="true"><use href="#logo"/></svg><span data-name></span></a>
+<p>Updates, resources and guides in one place.</p>
+<nav class="row" aria-label="Footer"><a href="#home" data-go="home">Home</a><a href="#feed" data-go="updates">Updates</a><a href="#feed" data-go="resources">Resources</a><a href="#feed" data-go="articles">Articles</a><a href="#about" data-go="about">About</a></nav>
+<div class="social"></div>
+<div class="row"><p>© <span id="year"></span> <span data-name></span>. All rights reserved.</p><button class="btn" id="top">Back to top</button></div>
+</div></footer>
+
+<dialog class="drawer" id="menu" aria-label="Navigation"><div class="inner"><div class="head"><span class="brand"><svg aria-hidden="true"><use href="#logo"/></svg><span data-name></span></span><button class="icon" data-close aria-label="Close menu" data-icon="x"></button></div><nav class="nav" id="side"></nav></div></dialog>
+
+<dialog class="drawer right" id="settings" aria-labelledby="h-set"><div class="inner"><div class="head"><h2 id="h-set">Settings</h2><button class="icon" data-close aria-label="Close settings" data-icon="x"></button></div>
+<div id="opts"></div><button class="btn" id="reset">Reset to default</button><p style="margin-top:14px;font-size:.85rem">Preferences are saved in this browser only.</p></div></dialog>
+
+<dialog class="pop" id="search" aria-label="Search"><div class="inner"><div class="head"><input id="q" type="text" role="searchbox" aria-label="Search content" placeholder="Search content" autocomplete="off" autofocus><button class="btn" id="clear">Clear</button><button class="icon" data-close aria-label="Close search" data-icon="x"></button></div><div class="row" id="sChips" role="group" aria-label="Search category"></div><div id="results" aria-live="polite"></div></div></dialog>
+
+<dialog class="pop" id="detail" aria-labelledby="dTitle"><div class="inner"><div class="head"><h2 id="dTitle"></h2><button class="icon" data-close aria-label="Close" data-icon="x"></button></div><div class="meta" id="dMeta"></div><p class="body" id="dBody"></p></div></dialog>
+
+<noscript><p class="wrap">Please enable JavaScript to view the content.</p></noscript>
+<script>
+'use strict';
+const SITE={name:'Rifat Hosen Zip'};
+/* SOCIAL URLS: paste full https:// links; email is just the address */
+const SOCIAL={Facebook:'',YouTube:'',Telegram:'',Instagram:'',GitHub:'',Email:''};
+/* ===== ABOUT SECTION: EDIT HERE ===== */
+const PROFILE={
+ name:'Rifat Hosen', // your name
+ // your introduction
+ intro:'Rifat Hosen Zip is my personal digital platform, where I share technology updates, articles, useful resources, APKs, educational content, AI tools and guides.',
+ // purpose of the website
+ about:'The goal of this website is to keep helpful material in one easy place, so you can search, browse by category and quickly find what you need.',
+ photo:'', // profile photo, e.g. 'profile.jpg' (leave '' for the RH monogram)
+ portfolioUrl:'' // paste your portfolio URL or relative path, e.g. 'folder/page.html' (leave '' to hide the button)
+};
+/* CATEGORIES: key:[name, description, color, icon] */
+const CATS={
+updates:['Latest Updates','News, announcements, and recent updates.','#2457f5','bell'],
+resources:['Resources','Useful files, links, documents, and downloads.','#0f8f83','folder'],
+articles:['Articles','Technology articles, tutorials, and guides.','#7c4dff','file'],
+apps:['APK & Apps','Android applications and software resources.','#238b45','phone'],
+ai:['AI Tools','AI tools, prompts, and AI-related guides.','#c23d86','spark'],
+education:['Education','Learning materials, educational content, and tutorials.','#c46a10','book']};
+
+/* ===== YOUR CONTENT =====
+ Add, edit or delete one line per item. Commit to GitHub to publish.
+ category: updates (updates) | resources | articles (new articles) | apps (APK links) | ai (AI tools) | education (educational resources)
+ url: leave '' to open the text in a popup, or paste a link (APK, download, tool page).
+ date: YYYY-MM-DD. featured:true shows it under Featured. type sets the button label. icon: bell, folder, file, phone, spark, book. */
+const item=(id,category,title,date,description,content,featured=false,type='article',url='',icon='')=>({id,title,category,description,date,content,url,icon,featured,type});
+const contentItems=[
+item(1,'updates','Demo: Welcome to the new website','2026-12-27','The first version of this digital hub is ready.','This is demonstration content.\n\nUse this space to announce what is new on your site.'),
+item(2,'resources','Demo: Student file checklist','2026-12-24','A simple way to keep important documents organised.','Demonstration content.\n\n1. Make one folder per subject.\n2. Name files with a date.\n3. Keep a backup copy.',true,'resource'),
+item(3,'articles','Demo: Five habits for safer browsing','2026-12-20','Small steps that protect your accounts.','Demonstration content.\n\nUse unique passwords, turn on two-step verification, update your software, check links before opening them and back up your files.',true),
+item(4,'apps','Demo: How to check an APK before installing','2026-12-18','What to verify before adding an Android app.','Demonstration content.\n\nDownload from the developer or a trusted store, review requested permissions and keep Play Protect turned on.',true,'guide'),
+item(5,'ai','Demo: Writing a clearer AI prompt','2026-12-15','Give the goal, context and format you want.','Demonstration content.\n\nState your goal, describe who it is for, add any limits and ask for a specific format. Check important facts yourself.',true,'guide'),
+item(6,'education','Demo: Plan a weekly study routine','2026-12-10','Break big subjects into short sessions.','Demonstration content.\n\nPick three priorities, study in focused blocks and review on the weekend.',false,'guide'),
+item(7,'updates','Demo: New categories are open','2026-12-05','Browse content by the topic you need.','Demonstration content.\n\nSix categories are available from the menu and homepage.')];
+
+/* ===== APP ===== */
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const P={menu:'M4 6h16M4 12h16M4 18h16',x:'M6 6l12 12M18 6 6 18',search:'M11 4a7 7 0 100 14 7 7 0 000-14zm5 12 5 5',moon:'M20 14A8 8 0 0110 4a8 8 0 1010 10z',gear:'M4 7h10m4 0h2M4 17h2m4 0h10M16 5v4M8 15v4',home:'M4 11l8-7 8 7v9h-5v-6H9v6H4z',bell:'M6 17v-6a6 6 0 0112 0v6l2 1H4zm4 4h4',folder:'M3 6h6l2 2h10v11H3z',file:'M6 3h9l4 4v14H6zm3 9h7m-7 4h7',phone:'M7 3h10v18H7zm4 15h2',spark:'M12 3l2.5 6.5L21 12l-6.500 2.5L12 21l-2.500-6.500L3 12l6.500-2.500z',book:'M4 5q4-2 8 1 4-3 8-1v14q-4-2-8 1-4-3-8-1zm8 1v14',info:'M12 3a9 9 0 100 18 9 9 0 000-18zm0 8v6m0-10v.1',
+Facebook:'M14 21v-8h3l.5-4H14V7q0-1.500 2-1.500h2V2h-3q-5 0-5 5v2H7v4h3v8',YouTube:'M3 7q9-2 18 0 1 5 0 10-9 2-18 0-1-5 0-10zm7 2v6l5-3z',Telegram:'M21 4 3 11l6 2 2 7 3-4 5 3zM9 13l8-6',Instagram:'M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5zm4 5a4 4 0 100 8 4 4 0 000-8zm5-1v.1',GitHub:'M9 21v-4q-5 1-6-3m12 7v-5q4-1 4-6 0-2-1-3V3l-4 2H10L6 3v4Q5 8 5 10q0 5 4 6',Email:'M3 6h18v12H3zm0 1 9 7 9-7'};
+const ic=n=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${P[n]||P.file}"/></svg>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fmt=d=>new Date(d+'T00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const sorted=[...contentItems].sort((a,b)=>b.date.localeCompare(a.date));
+const meta=i=>`<span class="tag" style="--c:${CATS[i.category][2]}">${CATS[i.category][0]}</span><time datetime="${i.date}">${fmt(i.date)}</time>`;
+const action=i=>{const label={resource:'View resource',guide:'Explore'}[i.type]||'Read more';
+ return i.url?`<a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${label}</a>`:`<button class="btn" data-id="${i.id}" aria-label="${label}: ${esc(i.title)}">${label}</button>`};
+let filter='all',showAll=false,sFilter='all';
+const chips=(on,attr)=>[['all',['All']],...Object.entries(CATS)].map(([k,v])=>`<button class="chip" ${attr}="${k}" aria-pressed="${k===on}">${v[0]}</button>`).join('');
+
+function feed(){
+ const found=sorted.filter(i=>filter==='all'||i.category===filter),shown=showAll?found:found.slice(0,4);
+ $('#chips').innerHTML=chips(filter,'data-filter');
+ $('#feedTitle').textContent=filter==='all'?'Latest updates':CATS[filter][0];
+ $('#list').innerHTML=shown.map(i=>`<article class="card item"><div class="meta">${meta(i)}</div><div><h3>${esc(i.title)}</h3><p>${esc(i.description)}</p></div>${action(i)}</article>`).join('')||'<p>Nothing here yet. Choose another category or View all.</p>';
+ $('#all').textContent=showAll&&filter==='all'?'Show fewer':'View all';
+}
+function mark(k){$$('[data-go]:not(.brand):not(.btn)').forEach(a=>a.setAttribute('aria-current',a.dataset.go===k))}
+let hold=0;
+function go(k){
+ if(CATS[k]){filter=k;showAll=false;feed()}
+ mark(k);hold=Date.now()+900;
+ $(k==='home'?'#home':k==='about'?'#about':'#feed').scrollIntoView();
+}
+function results(){
+ const q=$('#q').value.trim().toLowerCase();
+ const found=sorted.filter(i=>(sFilter==='all'||i.category===sFilter)&&`${i.title} ${i.description} ${CATS[i.category][0]}`.toLowerCase().includes(q));
+ $('#sChips').innerHTML=chips(sFilter,'data-s');
+ $('#results').innerHTML=found.map(i=>`<button class="res" data-id="${i.id}">${esc(i.title)}<small>${CATS[i.category][0]}: ${esc(i.description)}</small></button>`).join('')||'<p style="margin-top:14px">No results. Try a shorter word or choose All.</p>';
+}
+function openItem(id){
+ const i=contentItems.find(x=>x.id==id);
+ if(i.url){open(i.url,'_blank','noopener,noreferrer');return}
+ $('#dTitle').textContent=i.title;$('#dMeta').innerHTML=meta(i);$('#dBody').textContent=i.content;
+ $('#detail').showModal();
+}
+
+/* Settings */
+const KEY='rhz-settings',DEF={theme:'system',accent:'#2457f5',density:'comfortable'},dark=matchMedia('(prefers-color-scheme: dark)');
+let cfg={...DEF};
+try{cfg={...DEF,...JSON.parse(localStorage.getItem(KEY))}}catch(e){}
+function apply(){
+ const r=document.documentElement,t=cfg.theme==='system'?(dark.matches?'dark':'light'):cfg.theme;
+ r.dataset.theme=t;r.dataset.density=cfg.density;r.style.setProperty('--accent',cfg.accent);
+ $('meta[name=theme-color]').content=t==='dark'?'#0f1832':'#ffffff';
+ $$('#opts input').forEach(x=>x.checked=cfg[x.name]===x.value);
+}
+function save(){apply();try{localStorage.setItem(KEY,JSON.stringify(cfg))}catch(e){}}
+const group=(name,title,list)=>`<fieldset><legend>${title}</legend>${list.map(([v,l,c])=>`<label><input type="radio" name="${name}" value="${v}">${c?`<span class="dot" style="background:${v}"></span>`:''}${l}</label>`).join('')}</fieldset>`;
+
+/* Start */
+$('#opts').innerHTML=group('theme','Appearance',[['light','Light'],['dark','Dark'],['system','System']])
++group('accent','Accent color',[['#2457f5','Blue',1],['#6d3fe0','Purple',1],['#0b766c','Teal',1],['#b82e62','Rose',1]])
++group('density','Content density',[['comfortable','Comfortable'],['compact','Compact']]);
+apply();
+$$('[data-name]').forEach(e=>e.textContent=SITE.name);
+$$('[data-icon]').forEach(e=>e.innerHTML=ic(e.dataset.icon));
+$('#year').textContent=new Date().getFullYear();
+$('#cats').innerHTML=Object.entries(CATS).map(([k,[n,d,c,i]])=>`<button class="card" style="--c:${c}" data-cat="${k}"><span class="tile">${ic(i)}</span><h3>${n}</h3><p>${d}</p><span class="go">Explore →</span></button>`).join('');
+$('#featured').innerHTML=sorted.filter(i=>i.featured).map(i=>`<article class="card" style="--c:${CATS[i.category][2]}"><span class="tile">${ic(i.icon||CATS[i.category][3])}</span><div class="meta">${meta(i)}</div><h3>${esc(i.title)}</h3><p>${esc(i.description)}</p>${action(i)}</article>`).join('');
+$('#side').innerHTML=[['home','Home','home'],...Object.entries(CATS).map(([k,v])=>[k,v[0],v[3]]),['about','About','info']].map(([k,n,i])=>`<a href="#${CATS[k]?'feed':k}" data-go="${k}">${ic(i)}${n}</a>`).join('');
+$$('.social:not(#aboutSocial)').forEach(box=>box.innerHTML=Object.entries(SOCIAL).map(([n,u])=>{
+ if(!u)return `<span role="img" aria-label="${n}: not set up yet" title="${n}: not set up yet">${ic(n)}</span>`;
+ const href=n==='Email'?'mailto:'+u:u;
+ return `<a href="${esc(href)}" aria-label="${n}"${n==='Email'?'':' target="_blank" rel="noopener noreferrer"'}>${ic(n)}</a>`}).join(''));
+$('#pName').textContent=$('#pCardName').textContent=PROFILE.name;
+$('#pIntro').textContent=PROFILE.intro;$('#pSite').textContent=PROFILE.about;
+if(PROFILE.photo){const img=$('#photo');
+ img.onload=()=>{img.hidden=false;$('#monogram').setAttribute('hidden','')};
+ img.onerror=()=>img.hidden=true;
+ img.alt=PROFILE.name;img.loading='eager';img.src=PROFILE.photo}
+if(PROFILE.portfolioUrl.trim()){$('#portfolio').href=PROFILE.portfolioUrl.trim();$('#portfolio').hidden=false}
+$('#aboutSocial').innerHTML=Object.entries(SOCIAL).filter(([,u])=>u).map(([n,u])=>`<a href="${esc(n==='Email'?'mailto:'+u:u)}" aria-label="${n}"${n==='Email'?'':' target="_blank" rel="noopener noreferrer"'}>${ic(n)}</a>`).join('');
+feed();mark('home');
+
+/* Events */
+document.addEventListener('click',e=>{
+ if(e.target.matches('dialog'))return e.target.close(); // backdrop
+ const t=e.target.closest('a,button');if(!t)return;
+ const d=t.dataset;
+ if(d.open){if(d.open==='search'){sFilter=filter;results()}$('#'+d.open).showModal()}
+ else if('close' in d)t.closest('dialog').close();
+ else if(d.go){e.preventDefault();t.closest('dialog')?.close();go(d.go)}
+ else if('scroll' in d){e.preventDefault();$(t.hash).scrollIntoView()}
+ else if(d.cat)go(d.cat);
+ else if(d.filter){filter=d.filter;showAll=false;feed();mark(filter);$(`[data-filter="${filter}"]`).focus()}
+ else if(d.s){sFilter=d.s;results();$(`[data-s="${sFilter}"]`).focus()}
+ else if(d.id){$('#search').close();openItem(d.id)}
+});
+$('#all').onclick=()=>{if(filter==='all')showAll=!showAll;else{filter='all';showAll=true}feed()};
+$('#q').oninput=results;
+$('#clear').onclick=()=>{$('#q').value='';results();$('#q').focus()};
+$('#search').addEventListener('keydown',e=>{
+ const list=[$('#q'),...$$('.res')],n=list.indexOf(document.activeElement);
+ if((e.key==='ArrowDown'||e.key==='ArrowUp')&&n>=0){e.preventDefault();list[(n+(e.key==='ArrowDown'?1:-1)+list.length)%list.length].focus()}
+ else if(e.key==='Enter'&&n===0&&list[1]){e.preventDefault();list[1].click()}
+});
+$('#themeBtn').onclick=()=>{cfg.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';save()};
+$('#opts').onchange=e=>{cfg[e.target.name]=e.target.value;save()};
+$('#reset').onclick=()=>{cfg={...DEF};apply();try{localStorage.removeItem(KEY)}catch(e){}};
+dark.addEventListener('change',apply);
+$('#top').onclick=()=>{scrollTo(0,0);mark('home');$('header .brand').focus({preventScroll:true})};
+const spy=new IntersectionObserver(list=>list.forEach(x=>{
+ if(x.isIntersecting&&Date.now()>hold)mark(x.target.id==='feed'?(filter==='all'?'updates':filter):x.target.id);
+}),{rootMargin:'-30% 0px -60%'});
+['#home','#feed','#about'].forEach(s=>spy.observe($(s)));
+</script>
+</body>
+</html>

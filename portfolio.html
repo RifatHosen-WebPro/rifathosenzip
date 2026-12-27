@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta name="google-site-verification" content="ig3c7h7moG5KEgoFdgSVvL3xzHlUnNosr_-1zGcsg8o" />
+  <meta content='Md Rifat Hosen - Building High-Converting Sites, Driving Traffic & Generating Leads.' name='description'/>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CLE344S9RK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CLE344S9RK');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <title>Md Rifat Hosen | Professional Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Rifat Hosen - Web Developer, SEO Expert & Lead Generation Specialist.">
+    <meta name="keywords" content="Rifat Hosen, Web Developer, SEO Expert, Lead Generation Specialist, Portfolio, Bangladesh">
+    
+    <!-- Preload Hero Image -->
+    <link rel="preload" as="image" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8dS4d6FAB-QwEitys8lE5Aq3hSuFG-DWEYfZEzsc7pEphK6FX7FhelBQ35xB1qob6C4m3Pu0YaczwGYYew7drKsaT_fYcd43Sc-CN6UZwMTLQv5fbZkoGEkHXLiw3jXr5OYIJSq6dq63CM60EPKvN0sM6z-1jJ1MkujVhyEpMV45jzaaW6fN5TyjFJUoC/s1600/Rifat_Hosen_Web.webp" fetchpriority="high">
+
+    <!-- Google Fonts Non-blocking -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    
+    <!-- Font Awesome Non-blocking -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3a86ff',
+                        darkBg: '#0f172a',
+                        cardBg: 'rgba(255, 255, 255, 0.05)',
+                    },
+                    fontFamily: {
+                        sans: ['Open Sans', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(58, 134, 255, 0.2);
+            border-color: rgba(58, 134, 255, 0.3);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #3a86ff, #8338ec);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(45deg, #3a86ff, #8338ec);
+            transition: all 0.3s ease;
+            background-size: 200% auto;
+        }
+
+        .btn-gradient:hover {
+            background-position: right center;
+            box-shadow: 0 0 20px rgba(58, 134, 255, 0.5);
+        }
+
+        .cursor::after {
+            content: '|';
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .project-image-container {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+        .project-image {
+            width: 100%;
+            height: auto;
+            transition: transform 3s ease;
+        }
+        .project-card:hover .project-image {
+            transform: translateY(calc(-100% + 250px));
+        }
+
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .bg-blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.35;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="antialiased relative">
+
+    <div class="bg-blob w-72 h-72 md:w-96 md:h-96 bg-primary top-0 left-0"></div>
+    <div class="bg-blob w-72 h-72 md:w-96 md:h-96 bg-purple-600 top-1/3 right-0"></div>
+    <div class="bg-blob w-72 h-72 md:w-96 md:h-96 bg-blue-800 bottom-0 left-1/4"></div>
+
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-heading font-bold text-2xl tracking-wider text-white">
+                        <span id="navName">Md Rifat Hosen</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-primary transition-colors text-sm font-semibold tracking-wide uppercase">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-primary transition-colors text-sm font-semibold tracking-wide uppercase">About</a>
+                    <a href="#skills" class="text-gray-300 hover:text-primary transition-colors text-sm font-semibold tracking-wide uppercase">Skills</a>
+                    <a href="#portfolio" class="text-gray-300 hover:text-primary transition-colors text-sm font-semibold tracking-wide uppercase">Portfolio</a>
+                    <a href="#contact" class="text-gray-300 hover:text-primary transition-colors text-sm font-semibold tracking-wide uppercase">Contact</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="text-gray-300 hover:text-white focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden glass-nav w-full border-t border-white/10">
+            <div class="px-4 pt-3 pb-5 space-y-2 text-center">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-white hover:text-primary">Home</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-white hover:text-primary">About</a>
+                <a href="#skills" class="block px-3 py-2 text-base font-medium text-white hover:text-primary">Skills</a>
+                <a href="#portfolio" class="block px-3 py-2 text-base font-medium text-white hover:text-primary">Portfolio</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-white hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-28 pb-16 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+                
+                <div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left z-10 reveal">
+                    <h1 class="text-4xl md:text-6xl font-heading font-extrabold text-white leading-tight mb-3">
+                        Hi, I'm <br/>
+                        <span class="text-gradient" id="heroName">Md Rifat Hosen</span>
+                    </h1>
+                    <h2 class="text-xl md:text-2xl text-gray-300 font-medium mb-5 min-h-[32px]">
+                        <span id="typing-text" class="cursor text-primary">Web Developer</span>
+                    </h2>
+                    <p class="text-gray-400 mb-8 max-w-lg text-sm md:text-base leading-relaxed" id="heroDesc">
+                        Crafting digital experiences with modern web technologies, optimizing for search engines, and driving business growth through targeted lead generation.
+                    </p>
+                    
+                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                        <a href="#contact" class="btn-gradient text-white px-8 py-3 rounded-full font-semibold shadow-lg">Hire Me</a>
+                        <a href="#portfolio" class="glass-card text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors">View Work</a>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center md:justify-start gap-3 mt-8 max-w-md min-h-[44px]" id="heroSocials">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2 flex justify-center z-10 reveal floating">
+                    <div class="relative w-64 h-64 md:w-96 md:h-96">
+                        <div class="absolute inset-0 rounded-full border-2 border-primary border-dashed animate-[spin_12s_linear_infinite] opacity-50"></div>
+                        <div class="absolute inset-4 rounded-full bg-gradient-to-tr from-primary to-purple-600 opacity-20 blur-xl"></div>
+                        <img id="heroImage" 
+                             src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8dS4d6FAB-QwEitys8lE5Aq3hSuFG-DWEYfZEzsc7pEphK6FX7FhelBQ35xB1qob6C4m3Pu0YaczwGYYew7drKsaT_fYcd43Sc-CN6UZwMTLQv5fbZkoGEkHXLiw3jXr5OYIJSq6dq63CM60EPKvN0sM6z-1jJ1MkujVhyEpMV45jzaaW6fN5TyjFJUoC/s1600/Rifat_Hosen_Web.webp" 
+                             alt="Rifat Hosen" 
+                             width="384" 
+                             height="384" 
+                             fetchpriority="high" 
+                             class="absolute inset-2 w-[calc(100%-16px)] h-[calc(100%-16px)] object-cover rounded-full border-4 border-slate-800 shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14 reveal">
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-3">About <span class="text-primary">Me</span></h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="glass-card p-6 md:p-12 rounded-3xl reveal">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <h3 class="text-2xl font-heading font-semibold text-white mb-4">Who am I?</h3>
+                        <p class="text-gray-300 leading-relaxed mb-6 text-sm md:text-base" id="aboutText">
+                            <!-- Populated by JS -->
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6" id="aboutInfo">
+                            <!-- Populated by JS -->
+                        </div>
+                        <a href="#contact" class="inline-block mt-8 btn-gradient text-white px-6 py-2.5 rounded-full font-medium"><i class="fas fa-paper-plane mr-2"></i> Let's Talk</a>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 md:gap-6">
+                        <div class="glass-card p-5 md:p-6 rounded-2xl text-center">
+                            <h4 class="text-3xl md:text-4xl font-bold text-primary mb-1" id="statExp">2+</h4>
+                            <p class="text-xs md:text-sm text-gray-400 uppercase tracking-wide">Years Experience</p>
+                        </div>
+                        <div class="glass-card p-5 md:p-6 rounded-2xl text-center">
+                            <h4 class="text-3xl md:text-4xl font-bold text-primary mb-1" id="statProj">45+</h4>
+                            <p class="text-xs md:text-sm text-gray-400 uppercase tracking-wide">Projects Completed</p>
+                        </div>
+                        <div class="glass-card p-5 md:p-6 rounded-2xl text-center">
+                            <h4 class="text-3xl md:text-4xl font-bold text-primary mb-1" id="statClients">25+</h4>
+                            <p class="text-xs md:text-sm text-gray-400 uppercase tracking-wide">Happy Clients</p>
+                        </div>
+                        <div class="glass-card p-5 md:p-6 rounded-2xl text-center">
+                            <h4 class="text-3xl md:text-4xl font-bold text-primary mb-1" id="statAwards">1</h4>
+                            <p class="text-xs md:text-sm text-gray-400 uppercase tracking-wide">Awards Won</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 relative bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14 reveal">
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-3">My <span class="text-primary">Skills</span></h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+                <p class="text-gray-400 mt-3 max-w-2xl mx-auto text-sm md:text-base">Technologies and tools I work with on a daily basis to build modern web solutions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6" id="skillsContainer">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14 reveal">
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-3">Latest <span class="text-primary">Projects</span></h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolioContainer">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 relative bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14 reveal">
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-3">Get In <span class="text-primary">Touch</span></h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="reveal">
+                    <h3 class="text-2xl font-heading font-semibold text-white mb-3">Let's Talk</h3>
+                    <p class="text-gray-400 mb-6 text-sm md:text-base leading-relaxed">Feel free to reach out for collaborations, project inquiries, or just to say hi. I am always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+                    
+                    <div class="space-y-4" id="contactInfoContainer">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 md:p-8 rounded-3xl reveal">
+                    <form id="contactForm" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block text-xs uppercase font-medium text-gray-400 mb-1">Your Name</label>
+                                <input type="text" id="name" required class="w-full bg-slate-800/60 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-primary transition-colors text-sm">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs uppercase font-medium text-gray-400 mb-1">Your Phone</label>
+                                <input type="tel" id="phone" required class="w-full bg-slate-800/60 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-primary transition-colors text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-xs uppercase font-medium text-gray-400 mb-1">Your Email</label>
+                            <input type="email" id="email" required class="w-full bg-slate-800/60 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-primary transition-colors text-sm">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-xs uppercase font-medium text-gray-400 mb-1">Message</label>
+                            <textarea id="message" rows="4" required class="w-full bg-slate-800/60 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-primary transition-colors resize-none text-sm"></textarea>
+                        </div>
+                        <button type="submit" id="submitBtn" class="w-full btn-gradient text-white py-3.5 rounded-lg font-bold text-base flex justify-center items-center">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                        <div id="formMessage" class="text-center hidden mt-3"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-0 relative h-72 md:h-96 w-full filter grayscale hover:grayscale-0 transition-all duration-700" id="mapContainer">
+        <!-- Iframe inserted by JS -->
+    </section>
+
+    <footer class="bg-slate-950 py-8 border-t border-white/5 text-center relative z-10">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-gray-400 text-sm">
+                &copy; <span id="currentYear"></span> All rights reserved. Designed by <span id="footerName" class="text-primary font-semibold">Md Rifat Hosen</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const portfolioData = {
+            personal: {
+                name: "Md Rifat Hosen",
+                titles: ["Web Developer", "SEO Expert", "Lead Generation Specialist"],
+                phone: "+880 1410071200",
+                email: "rifathosen.work@gmail.com",
+                location: "Nilphamari, Rangpur, Bangladesh",
+                profileImage: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8dS4d6FAB-QwEitys8lE5Aq3hSuFG-DWEYfZEzsc7pEphK6FX7FhelBQ35xB1qob6C4m3Pu0YaczwGYYew7drKsaT_fYcd43Sc-CN6UZwMTLQv5fbZkoGEkHXLiw3jXr5OYIJSq6dq63CM60EPKvN0sM6z-1jJ1MkujVhyEpMV45jzaaW6fN5TyjFJUoC/s1600/Rifat_Hosen_Web.webp",
+                aboutText: "I am a passionate and driven tech professional specializing in building premium web applications, optimizing digital presence through advanced SEO strategies, and executing high-conversion lead generation campaigns. With a focus on modern UI/UX principles and clean code architecture, I transform complex requirements into seamless, intuitive digital experiences.",
+                stats: { experience: "3", projects: "50", clients: "35", awards: "2" },
+                socialLinks: [
+                    { name: 'LinkedIn', icon: 'fab fa-linkedin-in', url: 'https://www.linkedin.com/in/rifat-hosen-web/' },
+                    { name: 'WhatsApp', icon: 'fab fa-whatsapp', url: 'https://wa.me/8801410071200' },
+                  	{ name: 'Telegram', icon: 'fab fa-telegram', url: 'https://t.me/Rifathosen_Web' },
+                    { name: 'Facebook', icon: 'fab fa-facebook-f', url: 'https://www.facebook.com/RifatHosenWebPro' },
+                    { name: 'Instagram', icon: 'fab fa-instagram', url: 'https://www.instagram.com/rifathosen.web/' },
+                  	{ name: 'X', icon: 'fab fa-twitter', url: 'https://x.com/RifatHosen_Web' },
+                    { name: 'Threads', icon: 'fas fa-at', url: 'https://www.threads.com/@rifathosen.web' },
+                    { name: 'GitHub', icon: 'fab fa-github', url: '#' },
+                    { name: 'YouTube', icon: 'fab fa-youtube', url: 'https://www.youtube.com/@RifatHosen-Web' },
+                    { name: 'Discord', icon: 'fab fa-discord', url: '#' }
+                ]
+            },
+            skills: [
+                { name: 'HTML5', icon: 'fab fa-html5', color: '#E34F26', percentage: 95 },
+                { name: 'CSS3', icon: 'fab fa-css3-alt', color: '#1572B6', percentage: 90 },
+                { name: 'JavaScript', icon: 'fab fa-js', color: '#F7DF1E', percentage: 85 },
+                { name: 'WordPress', icon: 'fab fa-wordpress', color: '#21759B', percentage: 80 },
+                { name: 'SEO', icon: 'fas fa-search', color: '#4CAF50', percentage: 88 },
+                { name: 'Lead Gen', icon: 'fas fa-bullseye', color: '#FF5722', percentage: 85 }
+            ],
+            projects: [
+                {
+                    title: "Modern & Responsive Web Design",
+                    category: "Web Development",
+                    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbS8FtX8BS9HUUvFKU68jIAymCB_UmoSlLJs4xOd2TT9T75k8TCab0cNAnP22l3Er_dXX2T7zpczsQ67DhaFjD96VXmwKQ5cDkcGAF_i2MUVfLHyn2xV7qVqLNwtFpkvu1DZJYVuMjg15lMryMOTiah1-Uq2D1ekYSGVkgJenm90eevBjTYd8VZswYuRja/s1600/image1788992462",
+                    liveUrl: "#",
+                    githubUrl: "#"
+                },
+                {
+                    title: "Organic Traffic & Search Growth",
+                    category: "SEO",
+                    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGxlXYdoYhh6CcBV538J1uxNvVnrtXOEv_fspjG241MKRm67o_58tABSPsx2iVIHC88uHTCKBl-Eg7AoO-k7yTamNxMSYItS2tQn4-CqC-mQ04VCDlr4FvaY95bYDHlgt-JnT4vrdAmchcIyIu3_2N9oIPiUb77WF-AbwZc0Mk76uNy2kklNW5h0xck1Ds/s1600/image1788992587",
+                    liveUrl: "#",
+                    githubUrl: "#"
+                },
+                {
+                    title: "B2B Textile & Apparel Leads",
+                    category: "Lead Generation",
+                    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAIixxtCJOJMYLqWPxo-DGx-fxNTh997ofaLyoyOChBP00zegVcCAD5CxUweX6vB9f0ICPAbp8UN8lrm97g-F5CNh2mMKGOeVm4gjncjAWS4XHWfUOe-u24ZmROFBAdM3xrZ3d5jt7f2U1ubnRpdtzWmJuzGUOlZfQ-1RBQEhdRVFL917GhtHtGQD1kn58/s1600/image1788992635",
+                    liveUrl: "#",
+                    githubUrl: "#"
+                }
+            ],
+            mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114856.24132800373!2d88.76100529517178!3d25.93806126620959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e35b7194639c09%3A0xd3d2cb295bbde3ad!2sNilphamari%20District%2C%20Bangladesh!5e0!3m2!1sen!2sbd!4v1715000000000!5m2!1sen!2sbd",
+            telegram: {
+                botToken: "8862702216:AAEUYxzbGST1-gyQJnHtZSEzoHRiwZbzX_4",
+                chatId: "8879858518"
+            },
+            googleScriptUrl: "https://script.google.com/macros/s/AKfycbxfWRxbAbH1O-Dt3XePodDSCrNe59wDJhakSTQCS54UN66LQOBEKHVWU2GN1SqFFsg3/exec"
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('aboutText').textContent = portfolioData.personal.aboutText;
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            const heroSocials = document.getElementById('heroSocials');
+            portfolioData.personal.socialLinks.forEach(social => {
+                heroSocials.innerHTML += `
+                    <a href="${social.url}" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-300 hover:text-primary transition-all duration-300 hover:scale-110" aria-label="${social.name}">
+                        <i class="${social.icon}"></i>
+                    </a>
+                `;
+            });
+
+            const aboutInfo = document.getElementById('aboutInfo');
+            const infoItems = [
+                { label: 'Name', value: portfolioData.personal.name },
+                { label: 'Phone', value: `<a href="tel:${portfolioData.personal.phone.replace(/\s+/g, '')}" class="hover:text-primary transition">${portfolioData.personal.phone}</a>` },
+                { label: 'Email', value: `<a href="mailto:${portfolioData.personal.email}" class="hover:text-primary transition break-all">${portfolioData.personal.email}</a>` },
+                { label: 'Location', value: portfolioData.personal.location }
+            ];
+            infoItems.forEach(item => {
+                aboutInfo.innerHTML += `
+                    <div class="mb-2">
+                        <span class="block text-xs text-gray-500 uppercase tracking-wider font-semibold">${item.label}</span>
+                        <span class="text-gray-200 text-sm md:text-base">${item.value}</span>
+                    </div>
+                `;
+            });
+
+            const contactInfoContainer = document.getElementById('contactInfoContainer');
+            const contactDetails = [
+                { icon: 'fas fa-envelope', label: 'Email', value: portfolioData.personal.email, link: `mailto:${portfolioData.personal.email}` },
+                { icon: 'fas fa-phone-alt', label: 'Phone', value: portfolioData.personal.phone, link: `tel:${portfolioData.personal.phone.replace(/\s+/g, '')}` },
+                { icon: 'fas fa-map-marker-alt', label: 'Location', value: portfolioData.personal.location, link: '#' }
+            ];
+            contactDetails.forEach(detail => {
+                contactInfoContainer.innerHTML += `
+                    <a href="${detail.link}" class="flex items-center p-4 glass-card rounded-xl hover:border-primary transition-colors group">
+                        <div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors mr-4 flex-shrink-0">
+                            <i class="${detail.icon} text-lg md:text-xl"></i>
+                        </div>
+                        <div class="overflow-hidden">
+                            <p class="text-xs text-gray-400 font-medium">${detail.label}</p>
+                            <p class="text-white font-semibold text-sm md:text-base truncate">${detail.value}</p>
+                        </div>
+                    </a>
+                `;
+            });
+
+            const skillsContainer = document.getElementById('skillsContainer');
+            portfolioData.skills.forEach((skill, index) => {
+                skillsContainer.innerHTML += `
+                    <div class="glass-card p-5 rounded-2xl reveal group" style="transition-delay: ${index * 40}ms">
+                        <div class="flex justify-between items-center mb-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg flex-shrink-0">
+                                    <i class="${skill.icon} text-xl" style="color: ${skill.color}"></i>
+                                </div>
+                                <h4 class="text-white font-semibold text-base">${skill.name}</h4>
+                            </div>
+                            <span class="text-primary font-bold text-xs bg-primary/10 px-2.5 py-1 rounded-full">${skill.percentage}%</span>
+                        </div>
+                        <div class="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
+                            <div class="bg-gradient-to-r from-primary to-purple-500 h-2 rounded-full progress-bar relative" data-width="${skill.percentage}%" style="width: 0%;">
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            const portfolioContainer = document.getElementById('portfolioContainer');
+            portfolioData.projects.forEach((project, index) => {
+                portfolioContainer.innerHTML += `
+                    <div class="glass-card rounded-2xl overflow-hidden group project-card reveal" style="transition-delay: ${index * 60}ms">
+                        <div class="project-image-container relative bg-slate-800">
+                            <img src="${project.image}" alt="${project.title}" loading="lazy" decoding="async" class="project-image object-cover object-top w-full absolute top-0 left-0" onerror="this.src='https://placehold.co/600x400/1e293b/3a86ff?text=Project+Image'">
+                            
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 z-10">
+                                <div class="flex gap-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                    <a href="${project.liveUrl}" target="_blank" class="bg-primary hover:bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center shadow-lg" title="Live Preview">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="${project.githubUrl}" target="_blank" class="bg-slate-700 hover:bg-slate-600 text-white w-10 h-10 rounded-full flex items-center justify-center shadow-lg" title="View Source">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <p class="text-primary text-xs font-semibold mb-1">${project.category}</p>
+                            <h3 class="text-lg font-bold text-white group-hover:text-primary transition-colors">${project.title}</h3>
+                        </div>
+                    </div>
+                `;
+            });
+
+            document.getElementById('mapContainer').innerHTML = `
+                <iframe 
+                    src="${portfolioData.mapEmbedUrl}" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="absolute inset-0">
+                </iframe>
+                <div class="absolute inset-0 pointer-events-none shadow-[inset_0_0_50px_rgba(15,23,42,1)]"></div>
+            `;
+            
+            // 1. Typing Effect
+            const typeText = document.getElementById('typing-text');
+            const words = portfolioData.personal.titles;
+            let wordIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+
+            function type() {
+                const currentWord = words[wordIndex];
+                if (isDeleting) {
+                    typeText.textContent = currentWord.substring(0, charIndex - 1);
+                    charIndex--;
+                } else {
+                    typeText.textContent = currentWord.substring(0, charIndex + 1);
+                    charIndex++;
+                }
+
+                let typeSpeed = 100;
+                if (isDeleting) typeSpeed /= 2;
+
+                if (!isDeleting && charIndex === currentWord.length) {
+                    typeSpeed = 2000;
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    wordIndex = (wordIndex + 1) % words.length;
+                    typeSpeed = 500;
+                }
+
+                setTimeout(type, typeSpeed);
+            }
+            setTimeout(type, 1000);
+
+            // 2. Scroll Reveal & Progress
+            function reveal() {
+                var reveals = document.querySelectorAll(".reveal");
+                for (var i = 0; i < reveals.length; i++) {
+                    var windowHeight = window.innerHeight;
+                    var elementTop = reveals[i].getBoundingClientRect().top;
+                    var elementVisible = 60;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveals[i].classList.add("active");
+                        
+                        var progressBars = reveals[i].querySelectorAll('.progress-bar');
+                        progressBars.forEach(bar => {
+                            bar.style.width = bar.getAttribute('data-width');
+                            bar.style.transition = "width 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.1s"; 
+                        });
+                    }
+                }
+            }
+            window.addEventListener("scroll", reveal);
+            reveal();
+
+            // 3. Navbar scroll effect
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('shadow-lg');
+                } else {
+                    navbar.classList.remove('shadow-lg');
+                }
+            });
+
+            // 4. Mobile Menu
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => menu.classList.add('hidden'));
+            });
+
+            // 5. Contact Form Handling
+            const contactForm = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const formMessage = document.getElementById('formMessage');
+
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                const originalBtnText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Sending...';
+                submitBtn.disabled = true;
+                submitBtn.classList.add('opacity-70');
+
+                const textMessage = `
+🌟 <b>New Portfolio Message</b> 🌟
+👤 <b>Name:</b> ${name}
+📞 <b>Phone:</b> ${phone}
+📧 <b>Email:</b> ${email}
+💬 <b>Message:</b>
+${message}
+                `;
+
+                try {
+                    if(portfolioData.telegram.botToken && portfolioData.telegram.botToken !== "") {
+                        const tgUrl = `https://api.telegram.org/bot${portfolioData.telegram.botToken}/sendMessage`;
+                        await fetch(tgUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({
+                                chat_id: portfolioData.telegram.chatId,
+                                text: textMessage,
+                                parse_mode: 'HTML'
+                            })
+                        });
+                    }
+
+                    if(portfolioData.googleScriptUrl && portfolioData.googleScriptUrl !== ""){
+                        const formData = new FormData();
+                        formData.append('name', name);
+                        formData.append('phone', phone);
+                        formData.append('email', email);
+                        formData.append('message', message);
+                        
+                        await fetch(portfolioData.googleScriptUrl, {
+                            method: 'POST',
+                            body: formData,
+                            mode: 'no-cors'
+                        });
+                    }
+
+                    showMessage('Message sent successfully! I will get back to you soon.', 'success');
+                    contactForm.reset();
+
+                } catch (error) {
+                    console.error("Submission Error:", error);
+                    showMessage('Oops! Something went wrong. Please try again.', 'error');
+                } finally {
+                    submitBtn.innerHTML = originalBtnText;
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('opacity-70');
+                }
+            });
+
+            function showMessage(msg, type) {
+                formMessage.textContent = msg;
+                formMessage.className = `text-center p-3 rounded-lg mt-3 font-semibold text-sm ${type === 'success' ? 'bg-green-900/50 text-green-400 border border-green-800' : 'bg-red-900/50 text-red-400 border border-red-800'}`;
+                formMessage.classList.remove('hidden');
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>
