@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rifat Hosen Zip</title>
+  <meta name="description" content="Useful Tools, Knowledge, Technology, AI, Education and Resources." />
+  <link rel="canonical" href="https://rifathosenzip.com/" />
+  <meta name="theme-color" content="#0b0d12" />
+
+  <!-- Open Graph (Social Share Preview) -->
+  <meta property="og:title" content="Rifat Hosen Zip" />
+  <meta property="og:description" content="Useful Tools, Knowledge, Technology, AI, Education and Resources." />
+  <meta property="og:url" content="https://rifathosenzip.com/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #121620;
+      --surface-hover: #181e2c;
+      --border: #232a3b;
+      --text: #eef1f7;
+      --muted: #9aa4b8;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --accent-hover: #60a5fa;
+      --radius: 14px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ---------- Navbar ---------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 13, 18, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand .zip {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    .menu-btn {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero {
+      padding: 88px 0 64px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: var(--accent-hover);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto 32px;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: transform 0.15s, background 0.2s, border-color 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: #323c54;
+    }
+
+    /* ---------- Categories Grid ---------- */
+    .section {
+      padding: 28px 0 80px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .section-head h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s, border-color 0.2s, background 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      background: var(--surface-hover);
+      border-color: rgba(59, 130, 246, 0.55);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      flex-grow: 1;
+    }
+
+    .card-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent-hover);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      margin-top: auto;
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    /* ---------- Mobile Responsive ---------- */
+    @media (max-width: 780px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        padding: 12px 20px 18px;
+        gap: 4px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 10px 12px;
+      }
+
+      .hero {
+        padding: 64px 0 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        RIFAT<span class="zip">.ZIP</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="knowledge.html">Knowledge</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge">rifathosenzip.com</span>
+        <h1>Everything Useful in <span>One Place</span></h1>
+        <p>
+          Welcome to <strong>Rifat Hosen Zip</strong> — a curated hub for useful tools,
+          practical knowledge, technology, AI, education, and everyday resources.
+        </p>
+        <div class="hero-actions">
+          <a href="#explore" class="btn btn-primary">Explore Categories</a>
+          <a href="tools.html" class="btn btn-secondary">Open Tools</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-head">
+          <h2>Browse Hub</h2>
+          <p>Select a section to jump straight into its page.</p>
+        </div>
+
+        <div class="grid">
+          <a href="tools.html" class="card">
+            <div class="card-icon">&#128295;</div>
+            <h3>Useful Tools</h3>
+            <p>Handy web utilities and everyday digital tools built to save time and simplify tasks.</p>
+            <span class="card-link">Open Tools &rarr;</span>
+          </a>
+
+          <a href="knowledge.html" class="card">
+            <div class="card-icon">&#128218;</div>
+            <h3>Knowledge</h3>
+            <p>Clear guides, notes, and practical insights worth keeping and sharing.</p>
+            <span class="card-link">Read Guides &rarr;</span>
+          </a>
+
+          <a href="technology.html" class="card">
+            <div class="card-icon">&#128187;</div>
+            <h3>Technology</h3>
+            <p>Tips, workflows, software breakdowns, and modern tech essentials.</p>
+            <span class="card-link">Explore Tech &rarr;</span>
+          </a>
+
+          <a href="ai.html" class="card">
+            <div class="card-icon">&#10024;</div>
+            <h3>AI</h3>
+            <p>AI tools, useful prompts, and smart ways to get more done faster.</p>
+            <span class="card-link">View AI Hub &rarr;</span>
+          </a>
+
+          <a href="education.html" class="card">
+            <div class="card-icon">&#127891;</div>
+            <h3>Education</h3>
+            <p>Study materials, structured notes, and learning resources for students.</p>
+            <span class="card-link">Start Learning &rarr;</span>
+          </a>
+
+          <a href="resources.html" class="card">
+            <div class="card-icon">&#128193;</div>
+            <h3>Resources</h3>
+            <p>Curated links, templates, downloadable files, and helpful collections.</p>
+            <span class="card-link">Get Resources &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year"></span> Rifat Hosen Zip. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', isOpen);
+      menuBtn.innerHTML = isOpen ? '&#10005;' : '&#9776;';
+    });
+
+    // Close mobile menu when a link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.innerHTML = '&#9776;';
+      });
+    });
+
+    // Auto-update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
